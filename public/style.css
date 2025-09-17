@@ -1,0 +1,87 @@
+.con{
+    display:flex;
+    flex-direction: row;
+    width:100%;
+    background-color: rgb(13, 137, 159);
+}
+
+.con div {
+    padding:20px;
+    color:white;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+.con div a{
+    text-decoration: none;
+    color:white;
+}
+
+.con div:hover{
+    scale:1.2;
+}
+
+.con>.last{
+    margin-left: auto;
+}
+
+.grid{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.grid .heading{
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    font-size: 4rem;
+    font-style:normal;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top:50px;
+}
+
+.grid .sub-heading{
+    padding-left: 85px;
+    color:rgba(0, 0, 0, 0.585);
+    font-size: 1.8rem;
+    margin-bottom: 50px;
+}
+
+.grid .description{
+    width:60%;
+    font-size: 1.1rem;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.btn{
+    background-color: rgb(13, 137, 159);
+    border-radius: 25px;
+    color:white;
+    scale:1.2;
+}
+
+.btn:hover{
+    background-color: aqua;
+}
+
+.text-area{
+    height:300px;
+    width:500px;
+    border:2px black solid;
+    border-radius: 50px;
+}
+
+.label{
+    font-size: 1.5rem;
+}
+
+.blog{
+    margin-right:20px;
+    border:2px black solid;
+    border-radius: 25px;
+    text-align: justify;
+    padding:25px;
+    margin-bottom:20px;
+}
+ 
